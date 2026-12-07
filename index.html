@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kazališne ulaznice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <p class="sala">Velika dvorana</p>
+    <h1>Kazališne ulaznice</h1>
+</header>
+
+<main>
+    <section class="predstava">
+        <p class="termin">19:00</p>
+        <h2>Zimska priča</h2>
+        <p>Večernja predstava</p>
+    </section>
+
+    <form>
+        <p class="cijene">Odrasli 12 € · Djeca 7 €</p>
+
+        <div class="red">
+            <label for="odrasli">Odrasli</label>
+            <input type="number" id="odrasli" value="0" min="0">
+        </div>
+
+        <div class="red">
+            <label for="djeca">Djeca</label>
+            <input type="number" id="djeca" value="0" min="0">
+        </div>
+
+        <button type="button" onclick="izracunaj();">Izračunaj</button>
+    </form>
+
+    <p id="rezultat">Račun će se prikazati ovdje.</p>
+    <p class="napomena">Pravila računa su u datoteci script.js. Tu izračunaj iznos.</p>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
